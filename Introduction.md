@@ -1,0 +1,20 @@
+# **Introduction**
+Blender is a modding library for Cuphead, it adds things like custom charms, weapons, supers, dialogues, audio and more. It's built to make modding easier and much more friendly for beginners. When using it things like custom charms are reduced from hundreds of lines of code to only a couple of them. 
+
+# **Requirements**
+1. [Unity Editor v2017.4.9](https://unity.com/releases/editor/archive): Optional, only if your mod adds new assets to the game.
+2. [Latest version of BepInEx](https://github.com/BepInEx/BepInEx/releases): Required, the thing that loads all of your mods.
+3. [Latest version of Blender]
+
+# **Installation**
+1. [Follow the tutorial here to set up a basic BepInEx plugin](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/2_plugin_start.html), when asked for the unity version, use 2017.4.9, and when asked for the .NET target framework, use net35.
+2. Once you have a basic plugin in the BepInEx/plugins directory, make sure that the plugin's dll is located inside of a directory named after your mod. This will be important for adding new assets later.
+3. In your plugin initializer class, make sure that you use the `BepInDependency` attribute, the class's top should look like this:
+
+```
+[BepInPlugin(PluginInfo.PLUGIN_GUID, PluginInfo.PLUGIN_NAME, PluginInfo.PLUGIN_VERSION)]
+[BepInDependency("Blender")]
+public class Initializer : BaseUnityPlugin
+```
+
+4. Verify that your plugin is working by logging a message to the console and seeing if it shows in the log output.
