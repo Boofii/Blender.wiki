@@ -9,12 +9,13 @@ And of course C# knowledge is very important too.**
 # **Requirements**
 1. [Unity Editor v2017.4.9](https://unity.com/releases/editor/archive): Optional, only if your mod adds new assets to the game.
 2. [Latest version of BepInEx](https://github.com/BepInEx/BepInEx/releases): Required, the thing that loads all of your mods.
-3. [Latest version of Blender](https://github.com/Boofii/Blender/releases/tag/v1.0.0)
+3. [Latest version of Blender](https://github.com/Boofii/Blender/releases/tag/v1.0.0), Put it in the BepInEx/plugins directory.
 
 # **Installation**
 1. [Follow the tutorial here to set up a basic BepInEx plugin](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/2_plugin_start.html), when asked for the unity version, use 2017.4.9, and when asked for the .NET target framework, use net35.
 2. Once you have a basic plugin in the BepInEx/plugins directory, make sure that the plugin's dll is located inside of a directory named after your mod. This will be important for adding new assets later.
 3. In your plugin initializer class, make sure that you use the `BepInDependency` attribute, the class's top should look like this:
+4. You also have to add Blender as a reference to your BepInEx project.
 
 ```
 [BepInPlugin(PluginInfo.PLUGIN_GUID, PluginInfo.PLUGIN_NAME, PluginInfo.PLUGIN_VERSION)]
