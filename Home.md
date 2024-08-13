@@ -1,3 +1,5 @@
+**Note** Blender has a new and a better wiki found [here](https://boofii.github.io/blender-docs/).
+
 # **Introduction**
 Welcome to the Blender wiki!
 Blender is a modding library for Cuphead, it adds the ability to add things like custom charms, weapons, supers, dialogues, audio and more. It's built to make modding easier and much more friendly for beginners. When using it things like custom charms are reduced from hundreds of lines of code to only a couple of them.
