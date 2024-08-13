@@ -1,4 +1,5 @@
-**Note** Blender has a new and a better wiki found [here](https://boofii.github.io/blender-docs/).
+# **Note**
+Blender has a new and a better wiki found [here](https://boofii.github.io/blender-docs/).
 
 # **Introduction**
 Welcome to the Blender wiki!
